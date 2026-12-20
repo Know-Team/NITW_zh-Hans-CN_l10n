@@ -53,7 +53,8 @@ GhostuW(Ghostu)
 SouthFox09
 
 技术：
-Sunshine-Planet、Zhy
+Sunshine-Planet
+Zhy
 
 贴图：（排名不分先后）
 当康
