@@ -1,23 +1,38 @@
-# 识渡汉化组林中之夜完全汉化补丁 / °Know Team Night in the Woods Simplified Chinese localization patch
+# 识渡汉化组《林中之夜》简体中文补丁
 
-感谢各位的支持和等待。目前汉化已经完成文本和图片包括界面的全部汉化，进入正式 v1.0 版本。
+°Know Team · Night in the Woods Simplified Chinese Localization
 
-目前汉化唯一领取来源是QQ群。
-~~1群：293835063~~（已满）
-2群：249821086
-也欢迎各位前来闲聊反馈。
+适用于 Windows 64 位的 Steam 和 Epic 版本，包含中文对白、界面和图片。请先安装游戏本体。
 
-适用系统：Windows
+## 下载与安装
 
-适用平台：Steam/Epic
+1. 前往 [Releases](https://github.com/Know-Team/NITW_zh-Hans-CN_l10n/releases) 下载补丁 ZIP。首次安装请选择完整包。若已安装 v1.1，可选用 v1.1 升级至 v1.2 的增量包。
+2. 完全退出游戏，打开包含 `Night in the Woods.exe` 的游戏目录。
+3. 将压缩包中的内容解压到该目录，合并同名文件夹并覆盖文件。确认 `Night in the Woods_Data` 直接位于游戏目录下，再启动游戏。
 
-运行方式：解压至游戏目录下覆盖原文件即可。
+## 操作
 
-字体和字库实现沿用原 [3dm补丁](https://dl.3dmgame.com/patch/105604.html)。
+| 操作 | 默认按键 |
+| --- | --- |
+| 移动、选择 | 方向键或 WASD |
+| 跳跃 | 空格或 X |
+| 互动 | C 或 F |
+| 确认、推进对话 | 空格、X、C 或 F |
+| 取消、返回 | V 或 Esc |
+| 打开或关闭日记 | Esc |
+| 贝斯演奏 | 主键盘数字 1 至 4 |
 
-如果放入补丁出现崩溃，请在启动选项中加入-force-d3d9，即可正常运行。
+从 v1.2 开始，标题菜单、选项和额外内容支持鼠标。移动指针选中项目，左键确认，右键返回。音量可以点击、拖动或用滚轮调节。分辨率和画质点箭头立即应用，连续滚动时会在停下后应用最后选中的值。需要长按确认的操作请按住左键。
 
-感谢以下成员做出的贡献
+角色移动、剧情和日记仍按原有方式操作。
+
+## 反馈与制作
+
+遇到问题可在 [Issues](https://github.com/Know-Team/NITW_zh-Hans-CN_l10n/issues) 留言，请注明游戏平台、补丁版本、出错场景和复现步骤。也欢迎加入 QQ 群 249821086 交流。
+
+字体和字库实现沿用原 [3DM 补丁](https://dl.3dmgame.com/patch/105604.html)。制作方法见[汉化素材导入说明](docs/How2Use.md)和 [Windows 补丁构建说明](tools/windows/README.md)。
+
+## 制作人员
 
 监制：
 LeanderLin
@@ -39,6 +54,7 @@ SouthFox09
 
 技术：
 Sunshine-Planet
+Zhy
 
 贴图：（排名不分先后）
 当康
